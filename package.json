@@ -1,0 +1,24 @@
+{
+  "name": "ws-chat",
+  "version": "1.0.0",
+  "description": "![App Screenshot](frontend/public/ex1.png) ![App Screenshot](frontend/public/ex2.png) ![App Screenshot](frontend/public/ex3.png)",
+  "main": "index.js",
+  "scripts": {
+    "install:frontend": "cd frontend && npm install",
+    "install:backend": "cd ws-backend && npm install",
+    "install:all": "npm run install:frontend && npm run install:backend",
+
+    "dev": "concurrently \"npm run dev --prefix frontend\" \"npm run dev --prefix ws-backend\"",
+
+    "build": "npm run build --prefix ws-backend && npm run build --prefix frontend",
+    "start": "npm run start --prefix ws-backend && npm run start --prefix frontend",
+
+    "start:backend": "npm run start --prefix ws-backend"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "concurrently": "^9.2.1"
+  }
+}
